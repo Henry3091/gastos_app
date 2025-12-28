@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "715141145868",
+    "project_id": "gastos-app-141cd",
+    "storage_bucket": "gastos-app-141cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715141145868:android:209fedc5591c1408af5529",
+        "android_client_info": {
+          "package_name": "com.example.gastos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPOvoNcuI7F5e7ZHfyNve32Id6PtDynYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
